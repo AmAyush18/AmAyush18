@@ -2,7 +2,6 @@
 🎨 **Software / Product Engineer focused on building scalable, high-quality web experiences**  
 🛠 Currently building in **stealth mode** — an AI-native product focused on helping modern brands create better digital experiences  
 🤝 Excited to collaborate on **ambitious teams building products where design, performance, and engineering all matter**  
-🌱 Continuously sharpening skills across **TypeScript, React, Next.js, Node.js, PostgreSQL, and modern frontend architecture**  
 🧠 Exploring **GenAI, AI Agents, and AI-native product workflows** to create smarter user experiences  
 💡 Passionate about **design systems, performance optimization, developer experience, and system thinking**  
 ⚡ Strong believer that **great frontend is not just UI — it is speed, clarity, trust, and product impact**  
