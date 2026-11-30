@@ -10,7 +10,6 @@
 
 <a href="https://linkedin.com/in/amayush18"><img src="https://img.shields.io/badge/Den_Den_Mushi-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0820" alt="LinkedIn"/></a>
 <a href="https://x.com/bugless_bytes"><img src="https://img.shields.io/badge/News_Coo-@bugless__bytes-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0b0820" alt="X"/></a>
-<img src="https://visitcount.itsvg.in/api?id=AmAyush18&icon=0&color=0" alt="Visitors"/>
 
 </div>
 
