@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" width="360" height="500" role="img" aria-label="Wanted poster: AYUSH, bounty 1,000,000,000">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .08  0 0 0 .28 0"/>
+    </filter>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".72">
+      <stop offset=".6" stop-color="#7a4b1c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#5a3510" stop-opacity=".55"/>
+    </radialGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0820"/>
+      <stop offset="1" stop-color="#3b1142"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2=".5" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset=".5" stop-color="#ff6b35"/>
+      <stop offset="1" stop-color="#e63946"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="paperClip"><rect x="12" y="14" width="336" height="476" rx="3"/></clipPath>
+    <clipPath id="photoClip"><rect x="44" y="104" width="272" height="216"/></clipPath>
+  </defs>
+
+  <style>
+    .poster{transform-box:view-box;transform-origin:180px 6px;animation:sway 5s ease-in-out infinite}
+    @keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+    .serif{font-family:Georgia,'Times New Roman',Times,serif;fill:#3b2412}
+    .wanted{font-weight:900;font-size:54px;letter-spacing:3px}
+    .doa{font-weight:700;font-size:21px;letter-spacing:6px}
+    .name{font-weight:900;font-size:40px;letter-spacing:6px}
+    .bounty{font-weight:900;font-size:25px;letter-spacing:1px}
+    .small{font-weight:700;font-size:10px;letter-spacing:3px;fill:#6b4423}
+    .code{font:900 92px 'Fira Code',Menlo,Consolas,monospace}
+    .cursor{fill:#ffd166;animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .sweep{animation:sweep 4.5s ease-in-out infinite}
+    @keyframes sweep{0%,60%{transform:translateX(-260px)}100%{transform:translateX(420px)}}
+    .hat{transform-box:fill-box;transform-origin:center;animation:tilt 3s ease-in-out infinite}
+    @keyframes tilt{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(-2deg)}}
+    .twinkle{fill:#fff;animation:tw 2.5s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+  </style>
+
+  <!-- pin -->
+  <circle cx="180" cy="8" r="6" fill="#d62828" stroke="#7a1010" stroke-width="1.5"/>
+
+  <g class="poster">
+    <!-- paper -->
+    <rect x="12" y="14" width="336" height="476" rx="3" fill="#ecd9ac"/>
+    <g clip-path="url(#paperClip)">
+      <rect x="12" y="14" width="336" height="476" filter="url(#grain)"/>
+      <rect x="12" y="14" width="336" height="476" fill="url(#vignette)"/>
+    </g>
+    <rect x="22" y="24" width="316" height="456" fill="none" stroke="#3b2412" stroke-width="2" opacity=".7"/>
+
+    <text class="serif wanted" x="180" y="88" text-anchor="middle">WANTED</text>
+
+    <!-- photo -->
+    <rect x="40" y="100" width="280" height="224" fill="#3b2412"/>
+    <g clip-path="url(#photoClip)">
+      <rect x="44" y="104" width="272" height="216" fill="url(#night)"/>
+      <circle class="twinkle" cx="70"  cy="125" r="1.5"/>
+      <circle class="twinkle" cx="290" cy="135" r="1.3" style="animation-delay:-1s"/>
+      <circle class="twinkle" cx="250" cy="118" r="1.1" style="animation-delay:-1.8s"/>
+      <circle class="twinkle" cx="100" cy="300" r="1.2" style="animation-delay:-.6s"/>
+      <!-- straw hat sitting on the code -->
+      <g transform="translate(150 176)">
+        <g class="hat">
+          <path d="M-28 0 Q-28 -34 0 -34 Q28 -34 28 0 Z" fill="#f4c95d" stroke="#a87b1f" stroke-width="1.5"/>
+          <path d="M-28 -1 Q0 -8 28 -1 L28 -10 Q0 -17 -28 -10 Z" fill="#d62828"/>
+          <ellipse cx="0" cy="0" rx="52" ry="11" fill="#f4c95d" stroke="#a87b1f" stroke-width="1.5"/>
+        </g>
+      </g>
+      <text class="code" x="172" y="262" text-anchor="middle" fill="url(#fire)">&lt;/&gt;</text>
+      <rect class="cursor" x="262" y="232" width="12" height="32"/>
+      <!-- shine sweep -->
+      <g transform="skewX(-15)">
+        <rect class="sweep" x="44" y="104" width="120" height="216" fill="url(#shine)"/>
+      </g>
+    </g>
+
+    <text class="serif doa" x="180" y="354" text-anchor="middle">DEAD OR ALIVE</text>
+    <text class="serif name" x="180" y="402" text-anchor="middle">AYUSH</text>
+    <text class="serif bounty" x="180" y="446" text-anchor="middle">฿ 1,000,000,000 -</text>
+    <text class="serif small" x="180" y="470" text-anchor="middle">GRAND LINE · FRONTEND DIVISION</text>
+  </g>
+</svg>

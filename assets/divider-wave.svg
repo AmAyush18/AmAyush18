@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 50" width="1200" height="50" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".12" stop-color="#fff"/>
+      <stop offset=".88" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edges"><rect width="1200" height="50" fill="url(#fade)"/></mask>
+  </defs>
+  <style>
+    .a{animation:drift 6s linear infinite}
+    .b{animation:drift 9s linear infinite reverse}
+    @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+  </style>
+  <g mask="url(#edges)" fill="none" stroke-linecap="round">
+    <path class="b" d="M0 28 Q50 14 100 28 T200 28 T300 28 T400 28 T500 28 T600 28 T700 28 T800 28 T900 28 T1000 28 T1100 28 T1200 28 T1300 28 T1400 28" stroke="#0077b6" stroke-width="4" opacity=".7"/>
+    <path class="a" d="M0 25 Q50 10 100 25 T200 25 T300 25 T400 25 T500 25 T600 25 T700 25 T800 25 T900 25 T1000 25 T1100 25 T1200 25 T1300 25 T1400 25" stroke="#48cae4" stroke-width="3"/>
+    <g transform="translate(0 -3)">
+      <path class="a" d="M0 25 Q50 10 100 25 T200 25 T300 25 T400 25 T500 25 T600 25 T700 25 T800 25 T900 25 T1000 25 T1100 25 T1200 25 T1300 25 T1400 25" stroke="#caf0f8" stroke-width="1"/>
+    </g>
+  </g>
+</svg>
