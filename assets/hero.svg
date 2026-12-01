@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="AYUSH — Software / Product Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="AYUSH — Software Engineer">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#07061a"/>
@@ -130,8 +130,8 @@
   <!-- water surface slash across the title -->
   <path class="slash" d="M110 235 Q600 40 1090 200" fill="none" stroke="url(#waterSlash)" stroke-width="7" stroke-linecap="round" filter="url(#softGlow)"/>
 
-  <text class="sub" x="600" y="258" text-anchor="middle">SOFTWARE  ✦  PRODUCT ENGINEER</text>
-  <text class="tag" x="600" y="288" text-anchor="middle">Frontend Breathing · First Form  —  Sailing the Grand Line of the Web</text>
+  <text class="sub" x="600" y="258" text-anchor="middle">SOFTWARE ENGINEER</text>
+  <text class="tag" x="600" y="288" text-anchor="middle">Interface to database  —  I build the whole ship</text>
 
   <!-- the sea -->
   <g class="wave2">
