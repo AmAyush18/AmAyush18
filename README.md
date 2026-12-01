@@ -28,14 +28,17 @@
 
 > *"Great software is not just what you see on deck — it is **speed, clarity, trust, and impact**, all the way down to the hull."*
 
-| | |
-|---|---|
-| ⚔️ **Class** | Software Engineer who builds end to end: the interface people see, the services behind it, and the data underneath |
-| 🌑 **Current Arc** | Building in **stealth mode**: an AI-native product helping modern brands create better digital experiences |
-| 🧭 **Seeking Crew** | Ambitious teams building products where **design, performance & engineering** all matter |
-| 🧠 **In Training** | GenAI, AI Agents & AI-native product workflows |
-| 🔥 **Breathing Styles** | Design systems · Performance optimization · Developer experience · System thinking |
-| 🍖 **Fuel** | Ownership, fast learning environments & meaningful product challenges |
+⚔️ **Class** — Software Engineer who builds end to end: the interface people see, the services behind it, and the data underneath
+
+🌑 **Current Arc** — Building in **stealth mode**: an AI-native product helping modern brands create better digital experiences
+
+🧭 **Seeking Crew** — Ambitious teams building products where **design, performance & engineering** all matter
+
+🧠 **In Training** — GenAI, AI Agents & AI-native product workflows
+
+🔥 **Breathing Styles** — Design systems · Performance optimization · Developer experience · System thinking
+
+🍖 **Fuel** — Ownership, fast learning environments & meaningful product challenges
 
 </td>
 </tr>
