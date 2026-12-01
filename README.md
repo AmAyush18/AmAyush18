@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://ayushdwivedi.space"><img src="https://img.shields.io/badge/Log_Pose-ayushdwivedi.space-ff6b35?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNi4yNCA3Ljc2IDE0LjEyIDE0LjEyIDcuNzYgMTYuMjQgOS44OCA5Ljg4IDE2LjI0IDcuNzYiIGZpbGw9IndoaXRlIi8%2BPC9zdmc%2B&logoColor=white&labelColor=0b0820" alt="Portfolio: ayushdwivedi.space"/></a>
-<a href="https://linkedin.com/in/amayush18"><img src="https://img.shields.io/badge/Den_Den_Mushi-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0820" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/amayush18"><img src="https://img.shields.io/badge/Den_Den_Mushi-LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTMgMWgxOGEyIDIgMCAwIDEgMiAydjE4YTIgMiAwIDAgMS0yIDJIM2EyIDIgMCAwIDEtMi0yVjNhMiAyIDAgMCAxIDItMnpNNi45IDUuMmExLjcgMS43IDAgMSAwIDAgMy40IDEuNyAxLjcgMCAwIDAgMC0zLjR6TTUuNCA5LjdoM3Y5aC0zek0xMC40IDkuN2gyLjl2MS4zYy41LS45IDEuNi0xLjYgMy4xLTEuNiAyLjYgMCAzLjQgMS43IDMuNCA0LjN2NWgtM3YtNC41YzAtMS4yLS4zLTItMS40LTItMS4yIDAtMS45LjgtMS45IDIuMnY0LjNoLTMuMXoiLz48L3N2Zz4%3D&logoColor=white&labelColor=0b0820" alt="LinkedIn"/></a>
 <a href="https://instagram.com/codetherapist"><img src="https://img.shields.io/badge/Vivre_Card-@codetherapist-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0b0820" alt="Instagram"/></a>
 
 </div>
