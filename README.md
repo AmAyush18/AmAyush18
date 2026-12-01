@@ -2,12 +2,13 @@
 
 <img src="./assets/hero.svg" width="100%" alt="AYUSH — Software Engineer"/>
 
-<a href="https://github.com/AmAyush18">
+<a href="https://ayushdwivedi.space">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=FF6B35&center=true&vCenter=true&width=760&lines=Total+Concentration+-+Code+Breathing%2C+First+Form%3A+Ship+It;Setting+sail+for+the+Grand+Line+of+the+Web;Currently+building+an+AI-native+product+in+stealth;Speed.+Clarity.+Trust.+Impact.;I%27m+gonna+be+King+of+the+Builders!" alt="Typing intro"/>
 </a>
 
 <br/>
 
+<a href="https://ayushdwivedi.space"><img src="https://img.shields.io/badge/Log_Pose-ayushdwivedi.space-ff6b35?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBvbHlnb24gcG9pbnRzPSIxNi4yNCA3Ljc2IDE0LjEyIDE0LjEyIDcuNzYgMTYuMjQgOS44OCA5Ljg4IDE2LjI0IDcuNzYiIGZpbGw9IndoaXRlIi8%2BPC9zdmc%2B&logoColor=white&labelColor=0b0820" alt="Portfolio: ayushdwivedi.space"/></a>
 <a href="https://linkedin.com/in/amayush18"><img src="https://img.shields.io/badge/Den_Den_Mushi-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0820" alt="LinkedIn"/></a>
 <a href="https://instagram.com/codetherapist"><img src="https://img.shields.io/badge/Vivre_Card-@codetherapist-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0b0820" alt="Instagram"/></a>
 
